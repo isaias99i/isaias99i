@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Isaías Rosa — Full Stack &amp; Backend Software Engineer</title>
-  <desc id="bannerDesc">Software Engineer specialized in .NET 10, .NET 8, C#, Autonomous Bots/Workers, Legacy Modernization (.NET Framework 4.7.2 &amp; .NET Core 3.1 to .NET 10), React, TypeScript, SQL Server, Flutter, Docker, Kubernetes, and Clean Architecture. Developer since 02/2022.</desc>
+  <desc id="bannerDesc">Software Engineer specialized in .NET 10, legacy .NET systems, C#, React, TypeScript, SQL Server, Flutter, Docker, Kubernetes, and Clean Architecture. Developer since 02/2022.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -51,7 +51,7 @@
   <!-- Name & Headline -->
   <text x="56" y="124" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Isaías Rosa</text>
   <text x="56" y="164" fill="url(#accentText)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">Full Stack &amp; Backend Software Engineer</text>
-  <text x="56" y="198" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="400">B.Eng. Computer Engineering (UNIFACS)  •  .NET 10 APIs, Autonomous Bots &amp; Legacy Modernization</text>
+  <text x="56" y="198" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="400">B.Eng. in Computer Engineering (UNIFACS)  •  Scalable APIs, System Integration &amp; Clean Architecture</text>
 
   <!-- Tech Stack Pills -->
   <g font-family="Consolas, 'Cascadia Code', 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="600" text-anchor="middle">
@@ -83,10 +83,10 @@
   <line x1="862" y1="114" x2="1118" y2="114" stroke="#1E293B" stroke-width="1.5" />
 
   <text x="862" y="150" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">20 min → 2 sec</text>
-  <text x="862" y="172" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="500">Production SQL Optimization (~600x)</text>
+  <text x="862" y="172" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="500">Query Optimization (~600x Faster)</text>
 
   <line x1="862" y1="190" x2="1118" y2="190" stroke="#1E293B" stroke-width="1.5" />
 
-  <text x="862" y="226" fill="#3CE6A0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">.NET 4.7.2 → .NET 10</text>
-  <text x="862" y="248" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="500">APIs, Autonomous Bots &amp; Full Migration</text>
+  <text x="862" y="226" fill="#3CE6A0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">Legado → .NET 10</text>
+  <text x="862" y="248" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="500">APIs, Robôs Autônomos &amp; Migração .NET</text>
 </svg>

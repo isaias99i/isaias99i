@@ -1,201 +1,360 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="100%" role="img" aria-labelledby="afTitle afDesc">
-  <title id="afTitle">Aurora Financeiro — Offline-First Financial Platform Cockpit &amp; Architecture</title>
-  <desc id="afDesc">Visual showcase of Aurora Financeiro built with Flutter (Android &amp; Web WASM), Drift Offline-First sync, and Supabase PostgreSQL FORCE RLS with zero-float integer-cent precision.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="100%" role="img" aria-labelledby="afMobTitle afMobDesc">
+  <title id="afMobTitle">Aurora Financeiro — Interface Mobile Real (Início, Cartões e Crédito)</title>
+  <desc id="afMobDesc">Três telas mobile reais do aplicativo Aurora Financeiro em Flutter: aba Início com liquidez, ações rápidas e rosca de distribuição patrimonial por banco; aba Cartões com faturas abertas, limite global e importação PDF; e aba Crédito com financiamentos SAC 420 meses, fase de obra e índices do Banco Central.</desc>
 
   <defs>
-    <linearGradient id="afBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050912" />
-      <stop offset="55%" stop-color="#0A1222" />
-      <stop offset="100%" stop-color="#070E1C" />
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050913" />
+      <stop offset="50%" stop-color="#0A1222" />
+      <stop offset="100%" stop-color="#060C18" />
     </linearGradient>
 
-    <linearGradient id="afBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6CE6FF" stop-opacity="0.45" />
-      <stop offset="50%" stop-color="#B388FF" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#3CE6A0" stop-opacity="0.45" />
+    <linearGradient id="canvasBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6CE6FF" stop-opacity="0.40" />
+      <stop offset="50%" stop-color="#B388FF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#3CE6A0" stop-opacity="0.40" />
     </linearGradient>
 
-    <linearGradient id="heroCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E1B31" />
-      <stop offset="100%" stop-color="#0B1526" />
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10213A" />
+      <stop offset="100%" stop-color="#0B1628" />
     </linearGradient>
 
-    <radialGradient id="neuralGlow1" cx="25%" cy="20%" r="45%">
-      <stop offset="0%" stop-color="#6CE6FF" stop-opacity="0.14" />
+    <radialGradient id="topGlow" cx="50%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#6CE6FF" stop-opacity="0.11" />
       <stop offset="100%" stop-color="#6CE6FF" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="neuralGlow2" cx="85%" cy="80%" r="45%">
-      <stop offset="0%" stop-color="#3CE6A0" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#3CE6A0" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <!-- Outer Canvas -->
-  <rect x="2" y="2" width="1196" height="536" rx="20" fill="url(#afBg)" />
-  <rect x="2" y="2" width="1196" height="536" rx="20" fill="url(#neuralGlow1)" />
-  <rect x="2" y="2" width="1196" height="536" rx="20" fill="url(#neuralGlow2)" />
-  <rect x="2" y="2" width="1196" height="536" rx="20" fill="none" stroke="url(#afBorder)" stroke-width="2" />
+  <!-- Outer Showcase Container -->
+  <rect x="2" y="2" width="1196" height="646" rx="20" fill="url(#canvasBg)" />
+  <rect x="2" y="2" width="1196" height="646" rx="20" fill="url(#topGlow)" />
+  <rect x="2" y="2" width="1196" height="646" rx="20" fill="none" stroke="url(#canvasBorder)" stroke-width="2" />
+
+  <!-- Top Strip Caption -->
+  <text x="600" y="34" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2">AURORA FINANCEIRO  •  EXPERIÊNCIA MOBILE ANDROID (TEMA NEURAL CORE  •  OFFLINE-FIRST)</text>
 
   <!-- ======================================================================= -->
-  <!-- LEFT PANEL: AURORA FINANCEIRO COCKPIT MOCKUP (NEURAL CORE THEME)        -->
+  <!-- PHONE 1 (x=42..386): ABA INÍCIO (COCKPIT MOBILE)                        -->
   <!-- ======================================================================= -->
-  <rect x="24" y="22" width="716" height="496" rx="16" fill="#080F1E" stroke="#1E3350" stroke-width="1.4" />
+  <!-- Phone Hardware Bezel -->
+  <rect x="42" y="54" width="344" height="572" rx="34" fill="#111A2B" stroke="#2B3F5C" stroke-width="2" />
+  <rect x="52" y="64" width="324" height="552" rx="26" fill="#070D1A" />
+  <!-- Camera Punch-Hole & Status Bar -->
+  <circle cx="214" cy="77" r="4.5" fill="#020409" stroke="#1E293B" stroke-width="1" />
+  <text x="72" y="81" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">09:41</text>
+  <rect x="338" y="73" width="16" height="8" rx="2" fill="none" stroke="#94A3B8" stroke-width="1" />
+  <rect x="340" y="75" width="11" height="4" rx="1" fill="#3CE6A0" />
 
-  <!-- App Window Header -->
-  <rect x="24" y="22" width="716" height="46" rx="16" fill="#0C172B" />
-  <rect x="24" y="52" width="716" height="16" fill="#0C172B" />
-  <line x1="24" y1="68" x2="740" y2="68" stroke="#1E3350" stroke-width="1.2" />
+  <!-- Mobile AppBar: Início -->
+  <text x="68" y="108" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Início</text>
+  <rect x="278" y="95" width="36" height="18" rx="9" fill="#0A2823" stroke="#3CE6A0" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="288" cy="104" r="3" fill="#3CE6A0" />
+  <text x="295" y="107.5" fill="#3CE6A0" font-family="Consolas, monospace" font-size="8.5" font-weight="700">Sync</text>
+  <!-- Eye & Palette Icons -->
+  <circle cx="329" cy="104" r="5" fill="none" stroke="#A7B7D9" stroke-width="1.3" />
+  <circle cx="329" cy="104" r="1.8" fill="#A7B7D9" />
+  <circle cx="351" cy="104" r="5.5" fill="none" stroke="#A7B7D9" stroke-width="1.3" />
 
-  <circle cx="46" cy="45" r="5" fill="#FF6B6B" />
-  <circle cx="64" cy="45" r="5" fill="#FFC857" />
-  <circle cx="82" cy="45" r="5" fill="#3CE6A0" />
+  <!-- 1. _HeroLiquidityCard -->
+  <rect x="64" y="120" width="300" height="122" rx="14" fill="url(#heroGrad)" stroke="#6CE6FF" stroke-opacity="0.32" stroke-width="1.1" />
+  <text x="78" y="138" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10">Livre em conta</text>
+  <text x="78" y="160" fill="#3CE6A0" font-family="Consolas, 'Cascadia Code', monospace" font-size="19" font-weight="800">R$ 12.480,00</text>
 
-  <text x="104" y="49.5" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Aurora Financeiro</text>
-  <text x="226" y="49.5" fill="#A7B7D9" font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="11.5">•  Theme: Neural Core  •  Android &amp; Web (WASM)</text>
+  <text x="350" y="138" text-anchor="end" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10">Patrimônio</text>
+  <text x="350" y="156" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="13.5" font-weight="700">R$ 48.920,00</text>
+  <text x="350" y="170" text-anchor="end" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Hoje ~+R$ 18,40</text>
 
-  <!-- Sync Badge & Quick Capture Shortcut -->
-  <rect x="478" y="33" width="144" height="24" rx="12" fill="#0A2823" stroke="#3CE6A0" stroke-opacity="0.55" stroke-width="1" />
-  <circle cx="492" cy="45" r="3.8" fill="#3CE6A0" />
-  <text x="502" y="49" fill="#3CE6A0" font-family="Consolas, monospace" font-size="10.8" font-weight="700">Offline-First Sync</text>
+  <line x1="78" y1="178" x2="350" y2="178" stroke="#1E3350" stroke-width="1" />
 
-  <rect x="630" y="33" width="96" height="24" rx="12" fill="#10243D" stroke="#6CE6FF" stroke-opacity="0.5" stroke-width="1" />
-  <text x="678" y="49" text-anchor="middle" fill="#6CE6FF" font-family="Consolas, monospace" font-size="10.8" font-weight="700">[N] &lt; 3s</text>
+  <!-- 2x2 Metrics inside Hero -->
+  <text x="78" y="193" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Guardado / Rendendo</text>
+  <text x="78" y="207" fill="#3CE6A0" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 36.440,00</text>
 
-  <!-- Left NavigationRail (5 Real Destinations) -->
-  <line x1="132" y1="68" x2="132" y2="518" stroke="#182942" stroke-width="1.2" />
+  <text x="224" y="193" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Faturas</text>
+  <text x="224" y="207" fill="#FFC857" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 3.420,00</text>
 
-  <!-- Nav Item 1: Início (Selected) -->
-  <rect x="34" y="84" width="88" height="48" rx="10" fill="#12243E" stroke="#6CE6FF" stroke-opacity="0.55" stroke-width="1.2" />
-  <circle cx="78" cy="100" r="5" fill="#6CE6FF" />
-  <text x="78" y="122" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Início</text>
+  <text x="78" y="222" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Pendências</text>
+  <text x="78" y="236" fill="#FFC857" font-family="Consolas, monospace" font-size="11.5" font-weight="700">-R$ 4.900,00</text>
 
-  <!-- Nav Item 2: Extrato -->
-  <rect x="34" y="144" width="88" height="44" rx="10" fill="none" />
-  <rect x="72" y="154" width="12" height="10" rx="2" fill="none" stroke="#A7B7D9" stroke-width="1.5" />
-  <text x="78" y="180" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="11">Extrato</text>
+  <text x="224" y="222" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Saldo previsto</text>
+  <text x="224" y="236" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 7.580,00</text>
 
-  <!-- Nav Item 3: Cartões -->
-  <rect x="71" y="212" width="14" height="10" rx="2" fill="none" stroke="#A7B7D9" stroke-width="1.5" />
-  <text x="78" y="238" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="11">Cartões</text>
+  <!-- 2. _CockpitQuickActionsBar (4 real tiles: Importar, Guardar, Nova conta, Lançar) -->
+  <rect x="64" y="250" width="70" height="32" rx="8" fill="#0D182C" stroke="#1E3350" stroke-width="1" />
+  <text x="99" y="270" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">Importar</text>
 
-  <!-- Nav Item 4: Crédito -->
-  <polygon points="78,266 70,273 86,273" fill="none" stroke="#A7B7D9" stroke-width="1.4" />
-  <text x="78" y="295" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="11">Crédito</text>
+  <rect x="140" y="250" width="70" height="32" rx="8" fill="#0D182C" stroke="#1E3350" stroke-width="1" />
+  <text x="175" y="270" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">Guardar</text>
 
-  <!-- Nav Item 5: Planejar -->
-  <circle cx="78" cy="328" r="6" fill="none" stroke="#A7B7D9" stroke-width="1.5" />
-  <text x="78" y="352" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="11">Planejar</text>
+  <rect x="216" y="250" width="72" height="32" rx="8" fill="#0D182C" stroke="#1E3350" stroke-width="1" />
+  <text x="252" y="270" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">Nova conta</text>
 
-  <!-- Security Pill at Bottom of Rail -->
-  <rect x="34" y="458" width="88" height="44" rx="10" fill="#0D192D" stroke="#1E3350" stroke-width="1" />
-  <text x="78" y="477" text-anchor="middle" fill="#6CE6FF" font-family="Consolas, monospace" font-size="9.8" font-weight="700">Biometria</text>
-  <text x="78" y="492" text-anchor="middle" fill="#A7B7D9" font-family="Consolas, monospace" font-size="9.5">FLAG_SECURE</text>
+  <rect x="294" y="250" width="70" height="32" rx="8" fill="#102944" stroke="#6CE6FF" stroke-opacity="0.6" stroke-width="1.1" />
+  <text x="329" y="270" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">⚡ Lançar</text>
 
-  <!-- Cockpit Content Area (x=148..724) -->
-  <!-- Row 1: Panoramic Liquidity Hero Card -->
-  <rect x="148" y="84" width="576" height="114" rx="14" fill="url(#heroCardGrad)" stroke="#6CE6FF" stroke-opacity="0.32" stroke-width="1.2" />
+  <!-- 3. PatrimonyDistributionCard (Thin Donut Ring + Ranked Institution Legend) -->
+  <rect x="64" y="290" width="300" height="122" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <text x="78" y="310" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Distribuição do patrimônio</text>
+  <rect x="294" y="297" width="58" height="18" rx="9" fill="#12243E" />
+  <text x="323" y="309.5" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="9" font-weight="600">Por banco</text>
 
-  <text x="168" y="108" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10.8" font-weight="700" letter-spacing="0.8">SALDO EFETIVADO (BANK CLEARED)</text>
-  <text x="168" y="142" fill="#F8FAFC" font-family="Consolas, 'Cascadia Code', monospace" font-size="25" font-weight="800">R$ 48.920,00</text>
-  <rect x="168" y="156" width="234" height="24" rx="6" fill="#0A2823" />
-  <text x="178" y="172" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">▲ Rendimento CDI sincronizado (BCB)</text>
+  <!-- Thin Donut Ring (circumference for r=28 is ~175.9) -->
+  <circle cx="114" cy="364" r="28" fill="none" stroke="#182942" stroke-width="8" />
+  <circle cx="114" cy="364" r="28" fill="none" stroke="#820AD1" stroke-width="8" stroke-dasharray="85 176" stroke-dashoffset="0" transform="rotate(-90 114 364)" />
+  <circle cx="114" cy="364" r="28" fill="none" stroke="#EC7000" stroke-width="8" stroke-dasharray="55 176" stroke-dashoffset="-85" transform="rotate(-90 114 364)" />
+  <circle cx="114" cy="364" r="28" fill="none" stroke="#3CE6A0" stroke-width="8" stroke-dasharray="36 176" stroke-dashoffset="-140" transform="rotate(-90 114 364)" />
+  <text x="114" y="367.5" text-anchor="middle" fill="#F8FAFC" font-family="Consolas, monospace" font-size="9.5" font-weight="700">100%</text>
 
-  <line x1="434" y1="100" x2="434" y2="182" stroke="#1E3350" stroke-width="1.2" />
+  <!-- Ranked Bank Legend -->
+  <circle cx="164" cy="340" r="4" fill="#820AD1" />
+  <text x="174" y="343.5" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10.5">Nubank</text>
+  <text x="350" y="343.5" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">48,5%</text>
 
-  <text x="454" y="108" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10.8" font-weight="700" letter-spacing="0.8">CAIXA CONTÁBIL (LÍQUIDO)</text>
-  <text x="454" y="142" fill="#6CE6FF" font-family="Consolas, 'Cascadia Code', monospace" font-size="24" font-weight="800">R$ 43.180,50</text>
-  <text x="454" y="168" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="11.2">Deduz faturas abertas: </text>
-  <text x="582" y="168" fill="#FF6B6B" font-family="Consolas, monospace" font-size="11.5" font-weight="700">-R$ 5.739,50</text>
+  <circle cx="164" cy="364" r="4" fill="#EC7000" />
+  <text x="174" y="367.5" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10.5">Itaú</text>
+  <text x="350" y="367.5" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">31,2%</text>
 
-  <!-- Row 2 Left: Budget Thermometer Card -->
-  <rect x="148" y="212" width="280" height="132" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1.2" />
-  <text x="166" y="235" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Termômetro do Orçamento</text>
+  <circle cx="164" cy="388" r="4" fill="#3CE6A0" />
+  <text x="174" y="391.5" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10.5">Inter (CDB CDI)</text>
+  <text x="350" y="391.5" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="10.5" font-weight="700">20,3%</text>
 
-  <!-- Segmented Bar -->
-  <rect x="166" y="248" width="244" height="10" rx="5" fill="#182942" />
-  <rect x="166" y="248" width="118" height="10" rx="5" fill="#3CE6A0" />
-  <rect x="288" y="248" width="64" height="10" rx="5" fill="#FF6B6B" />
+  <!-- 4. Minhas Contas + [ Por banco | Por tipo ] -->
+  <text x="68" y="432" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Minhas Contas</text>
+  <rect x="242" y="418" width="122" height="20" rx="8" fill="#0D182C" stroke="#1E3350" stroke-width="1" />
+  <rect x="243" y="419" width="60" height="18" rx="7" fill="#162D4C" />
+  <text x="273" y="431.5" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="8.8" font-weight="700">Por banco</text>
+  <text x="333" y="431.5" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="8.8">Por tipo</text>
 
-  <circle cx="172" cy="278" r="4" fill="#3CE6A0" />
-  <text x="182" y="282" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.2">Receita Real:</text>
-  <text x="410" y="282" text-anchor="end" fill="#3CE6A0" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 14.500,00</text>
+  <!-- Account Group Card 1 -->
+  <rect x="64" y="444" width="300" height="52" rx="12" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <rect x="74" y="456" width="28" height="28" rx="8" fill="#820AD1" />
+  <text x="88" y="474" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">NU</text>
+  <text x="110" y="467" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.2" font-weight="700">Nubank (Conta + Caixinha)</text>
+  <text x="110" y="483" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="9.5">100% CDI • rendimento diário</text>
+  <text x="352" y="474" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11.8" font-weight="700">R$ 23.726,00</text>
 
-  <circle cx="172" cy="302" r="4" fill="#FF6B6B" />
-  <text x="182" y="306" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.2">Despesas (47%):</text>
-  <text x="410" y="306" text-anchor="end" fill="#FF6B6B" font-family="Consolas, monospace" font-size="11.5" font-weight="700">-R$ 6.840,00</text>
+  <!-- Account Group Card 2 -->
+  <rect x="64" y="502" width="300" height="48" rx="12" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <rect x="74" y="512" width="28" height="28" rx="8" fill="#EC7000" />
+  <text x="88" y="530" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">IT</text>
+  <text x="110" y="524" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.2" font-weight="700">Itaú Conta Principal</text>
+  <text x="110" y="539" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Conta corrente líquida</text>
+  <text x="352" y="530" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11.8" font-weight="700">R$ 15.263,00</text>
 
-  <circle cx="172" cy="326" r="4" fill="#B388FF" />
-  <text x="182" y="330" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.2">Credit Inflow (isolado):</text>
-  <text x="410" y="330" text-anchor="end" fill="#B388FF" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 1.920,00</text>
+  <!-- Floating Action Button (+) -->
+  <rect x="326" y="516" width="34" height="34" rx="11" fill="#6CE6FF" />
+  <text x="343" y="539" text-anchor="middle" fill="#06101E" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="800">+</text>
 
-  <!-- Row 2 Right: 18-Month Isolate Projection & Sandbox -->
-  <rect x="444" y="212" width="280" height="132" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1.2" />
-  <text x="462" y="235" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Futuro 18m &amp; Sandbox (Isolate)</text>
-  <rect x="646" y="220" width="64" height="20" rx="6" fill="#3A2A05" stroke="#FFC857" stroke-opacity="0.6" stroke-width="1" />
-  <text x="678" y="234" text-anchor="middle" fill="#FFC857" font-family="Consolas, monospace" font-size="10" font-weight="700">SANDBOX</text>
-
-  <!-- Chart Bars & Projection Curve -->
-  <line x1="462" y1="316" x2="706" y2="316" stroke="#1E3350" stroke-width="1" />
-  <rect x="472" y="294" width="20" height="22" rx="3" fill="#1E3A5F" />
-  <rect x="510" y="286" width="20" height="30" rx="3" fill="#1E3A5F" />
-  <rect x="548" y="278" width="20" height="38" rx="3" fill="#234E70" />
-  <rect x="586" y="268" width="20" height="48" rx="3" fill="#1F6E6C" />
-  <rect x="624" y="258" width="20" height="58" rx="3" fill="#289672" />
-  <rect x="662" y="248" width="20" height="68" rx="3" fill="#3CE6A0" />
-
-  <path d="M 482 290 Q 560 264 672 244" fill="none" stroke="#FFC857" stroke-width="2.2" stroke-dasharray="5,4" />
-  <text x="462" y="334" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10.8">Simula corte, renda extra e entrega de obra</text>
-
-  <!-- Row 3: Virtualized Grid & Smart Import Preview -->
-  <rect x="148" y="358" width="576" height="144" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1.2" />
-  <text x="166" y="381" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="12.2" font-weight="700">Grade Virtualizada (5.000+ linhas)  •  Smart Import (CSV · OFX · PDF com Senha)</text>
-  <line x1="166" y1="392" x2="706" y2="392" stroke="#182942" stroke-width="1" />
-
-  <text x="166" y="414" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">18/12  Rendimento Diário CDB (102% CDI)</text>
-  <rect x="470" y="401" width="96" height="18" rx="4" fill="#0A2823" />
-  <text x="518" y="413.5" text-anchor="middle" fill="#3CE6A0" font-family="Consolas, monospace" font-size="10">real_income</text>
-  <text x="706" y="414" text-anchor="end" fill="#3CE6A0" font-family="Consolas, monospace" font-size="11.8" font-weight="700">+R$ 312,45</text>
-
-  <text x="166" y="444" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">17/12  Parcela 024/420 SAC (TR + Rate-Locked)</text>
-  <rect x="470" y="431" width="96" height="18" rx="4" fill="#2C1219" />
-  <text x="518" y="443.5" text-anchor="middle" fill="#FF6B6B" font-family="Consolas, monospace" font-size="10">debt_payment</text>
-  <text x="706" y="444" text-anchor="end" fill="#FF6B6B" font-family="Consolas, monospace" font-size="11.8" font-weight="700">-R$ 2.480,10</text>
-
-  <text x="166" y="474" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">15/12  Fatura PDF Multi-Emissor (SHA-256)</text>
-  <rect x="470" y="461" width="96" height="18" rx="4" fill="#1F1638" />
-  <text x="518" y="473.5" text-anchor="middle" fill="#B388FF" font-family="Consolas, monospace" font-size="10">dedup_verified</text>
-  <text x="706" y="474" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11.8" font-weight="700">-R$ 1.890,00</text>
+  <!-- Mobile Bottom NavigationBar (5 destinations) -->
+  <rect x="52" y="560" width="324" height="56" rx="0" fill="#0A1324" />
+  <line x1="52" y1="560" x2="376" y2="560" stroke="#182942" stroke-width="1" />
+  <rect x="64" y="568" width="48" height="22" rx="11" fill="#132A46" />
+  <text x="88" y="583" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">•</text>
+  <text x="88" y="604" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">Início</text>
+  <text x="151" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Extrato</text>
+  <text x="214" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Cartões</text>
+  <text x="277" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Crédito</text>
+  <text x="340" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Planejar</text>
 
   <!-- ======================================================================= -->
-  <!-- RIGHT PANEL: 4 ARCHITECTURAL PILLARS                                    -->
+  <!-- PHONE 2 (x=428..772): ABA CARTÕES (FATURAS, LIMITE & IMPORTAÇÃO PDF)    -->
   <!-- ======================================================================= -->
+  <rect x="428" y="54" width="344" height="572" rx="34" fill="#111A2B" stroke="#2B3F5C" stroke-width="2" />
+  <rect x="438" y="64" width="324" height="552" rx="26" fill="#070D1A" />
+  <circle cx="600" cy="77" r="4.5" fill="#020409" stroke="#1E293B" stroke-width="1" />
+  <text x="458" y="81" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">09:41</text>
+  <rect x="724" y="73" width="16" height="8" rx="2" fill="none" stroke="#94A3B8" stroke-width="1" />
+  <rect x="726" y="75" width="11" height="4" rx="1" fill="#3CE6A0" />
 
-  <!-- Pillar 1 -->
-  <rect x="760" y="22" width="416" height="115" rx="14" fill="#0B1526" stroke="#3CE6A0" stroke-opacity="0.4" stroke-width="1.2" />
-  <text x="780" y="48" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="800">1. Motor Monetário Zero-Float (ADR-002)</text>
-  <text x="780" y="71" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">• 100% Money(int cents) + Decimal no Dart e BIGINT no</text>
-  <text x="780" y="90" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">  PostgreSQL: zero desvio de ponto flutuante (double).</text>
-  <text x="780" y="112" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">CHECK constraints de sinal + FontFeature.tabularFigures()</text>
+  <!-- Mobile AppBar: Cartões -->
+  <text x="454" y="108" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Cartões</text>
+  <rect x="664" y="95" width="36" height="18" rx="9" fill="#0A2823" stroke="#3CE6A0" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="674" cy="104" r="3" fill="#3CE6A0" />
+  <text x="681" y="107.5" fill="#3CE6A0" font-family="Consolas, monospace" font-size="8.5" font-weight="700">Sync</text>
+  <circle cx="715" cy="104" r="5" fill="none" stroke="#A7B7D9" stroke-width="1.3" />
+  <circle cx="737" cy="104" r="5.5" fill="none" stroke="#A7B7D9" stroke-width="1.3" />
 
-  <!-- Pillar 2 -->
-  <rect x="760" y="149" width="416" height="115" rx="14" fill="#0B1526" stroke="#6CE6FF" stroke-opacity="0.4" stroke-width="1.2" />
-  <text x="780" y="175" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="800">2. Financiamentos 420x, Obra &amp; BCB SGS</text>
-  <text x="780" y="198" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">• Tabelas SAC/Price, recalibração de Juros de Obra,</text>
-  <text x="780" y="217" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">  tranches TR/INCC e comparador Amortizar vs. Investir.</text>
-  <text x="780" y="239" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">Edge Function (Deno) • 11 séries oficiais Banco Central</text>
+  <!-- 1. cartoes_header_card -->
+  <rect x="450" y="120" width="300" height="128" rx="14" fill="url(#heroGrad)" stroke="#1E3350" stroke-width="1.1" />
+  <text x="464" y="139" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.8">Faturas abertas (dez/26)</text>
+  <text x="464" y="161" fill="#FFC857" font-family="Consolas, monospace" font-size="18.5" font-weight="800">R$ 3.420,00</text>
 
-  <!-- Pillar 3 -->
-  <rect x="760" y="276" width="416" height="115" rx="14" fill="#0B1526" stroke="#B388FF" stroke-opacity="0.4" stroke-width="1.2" />
-  <text x="780" y="302" fill="#B388FF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="800">3. Offline-First Real (Android + Web WASM)</text>
-  <text x="780" y="325" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">• 20 tabelas Drift (SQLite nativo + sqlite3.wasm Worker),</text>
-  <text x="780" y="344" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">  Outbox resiliente e delta-pull monotônico (updated_at).</text>
-  <text x="780" y="366" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">6 RPCs PL/pgSQL ACID idempotentes + Isolates em background</text>
+  <text x="736" y="139" text-anchor="end" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.8">Próximo mês (jan/27)</text>
+  <text x="736" y="158" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="13.5" font-weight="700">R$ 1.890,00</text>
 
-  <!-- Pillar 4 -->
-  <rect x="760" y="403" width="416" height="115" rx="14" fill="#0B1526" stroke="#FFC857" stroke-opacity="0.4" stroke-width="1.2" />
-  <text x="780" y="429" fill="#FFC857" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="800">4. Segurança Multi-Tenant &amp; Stress QA</text>
-  <text x="780" y="452" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">• PostgreSQL FORCE RLS + FKs compostas anti-cross-tenant</text>
-  <text x="780" y="471" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.2">  e parser local de PDFs protegidos por senha.</text>
-  <text x="780" y="493" fill="#A7B7D9" font-family="Consolas, monospace" font-size="11.2">Benchmarked: 10.000 lançamentos • Backup XLSX/CSV/JSON</text>
+  <!-- Global Credit Limit Bar -->
+  <text x="464" y="182" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Limite global utilizado</text>
+  <text x="736" y="182" text-anchor="end" fill="#3CE6A0" font-family="Consolas, monospace" font-size="9.8" font-weight="700">R$ 21.580,00 livre</text>
+  <rect x="464" y="190" width="272" height="6" rx="3" fill="#182942" />
+  <rect x="464" y="190" width="64" height="6" rx="3" fill="#6CE6FF" />
+
+  <!-- Real Action Buttons: Lançar no cartão & Importar fatura -->
+  <rect x="464" y="208" width="132" height="28" rx="8" fill="#133152" stroke="#6CE6FF" stroke-opacity="0.55" stroke-width="1" />
+  <text x="530" y="225.5" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">+ Lançar no cartão</text>
+
+  <rect x="604" y="208" width="132" height="28" rx="8" fill="#0C172B" stroke="#2D4A6F" stroke-width="1" />
+  <text x="670" y="225.5" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">Importar fatura</text>
+
+  <!-- 2. View Toggle: [ Faturas | Mapa 18m | Assinaturas ] -->
+  <rect x="450" y="256" width="300" height="28" rx="9" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <rect x="452" y="258" width="96" height="24" rx="7" fill="#162D4C" />
+  <text x="500" y="274" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">Faturas</text>
+  <text x="600" y="274" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10">Mapa 18m</text>
+  <text x="698" y="274" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10">Assinaturas</text>
+
+  <!-- 3. Card 1: Nubank Invoice -->
+  <rect x="450" y="292" width="300" height="162" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <rect x="464" y="306" width="28" height="28" rx="8" fill="#820AD1" />
+  <text x="478" y="324" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">NU</text>
+  <text x="500" y="317" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.8" font-weight="700">Nubank Ultravioleta</text>
+  <text x="500" y="332" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Fecha dia 24 • Vence dia 01</text>
+  <rect x="688" y="306" width="48" height="18" rx="9" fill="#3A2A05" />
+  <text x="712" y="318.5" text-anchor="middle" fill="#FFC857" font-family="'Segoe UI', sans-serif" font-size="9" font-weight="700">Aberta</text>
+
+  <line x1="464" y1="344" x2="736" y2="344" stroke="#182942" stroke-width="1" />
+
+  <text x="464" y="363" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="10.2">Supermercado • 18/12</text>
+  <text x="736" y="363" text-anchor="end" fill="#FF6B6B" font-family="Consolas, monospace" font-size="10.8" font-weight="700">-R$ 462,90</text>
+
+  <text x="464" y="384" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="10.2">Monitor 4K (03/10) • Fatura PDF</text>
+  <text x="736" y="384" text-anchor="end" fill="#FF6B6B" font-family="Consolas, monospace" font-size="10.8" font-weight="700">-R$ 540,00</text>
+
+  <text x="464" y="405" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">7 parcelas futuras projetadas</text>
+  <text x="736" y="405" text-anchor="end" fill="#FFC857" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 2.180,00</text>
+
+  <rect x="464" y="418" width="128" height="24" rx="7" fill="#0F1E36" stroke="#2D4A6F" stroke-width="1" />
+  <text x="528" y="433.5" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Antecipar parcelas</text>
+
+  <rect x="602" y="418" width="134" height="24" rx="7" fill="#0A2823" stroke="#3CE6A0" stroke-opacity="0.5" stroke-width="1" />
+  <text x="669" y="433.5" text-anchor="middle" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">Pagar fatura</text>
+
+  <!-- 4. Card 2: Itaú Invoice + PDF Batch Undo -->
+  <rect x="450" y="462" width="300" height="88" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <rect x="464" y="476" width="28" height="28" rx="8" fill="#EC7000" />
+  <text x="478" y="494" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">IT</text>
+  <text x="500" y="487" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">Itaú Personnalité</text>
+  <text x="500" y="502" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Fatura fechada • Vence 25/12</text>
+  <text x="736" y="493" text-anchor="end" fill="#F8FAFC" font-family="Consolas, monospace" font-size="12" font-weight="700">R$ 1.240,00</text>
+  <text x="464" y="534" fill="#B388FF" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">✓ PDF com senha importado (deduplicação SHA-256)</text>
+
+  <!-- Floating Action Button (+) -->
+  <rect x="712" y="516" width="34" height="34" rx="11" fill="#6CE6FF" />
+  <text x="729" y="539" text-anchor="middle" fill="#06101E" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="800">+</text>
+
+  <!-- Mobile Bottom NavigationBar (Cartões Active) -->
+  <rect x="438" y="560" width="324" height="56" fill="#0A1324" />
+  <line x1="438" y1="560" x2="762" y2="560" stroke="#182942" stroke-width="1" />
+  <rect x="576" y="568" width="48" height="22" rx="11" fill="#132A46" />
+  <text x="600" y="583" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">•</text>
+  <text x="474" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Início</text>
+  <text x="537" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Extrato</text>
+  <text x="600" y="604" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">Cartões</text>
+  <text x="663" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Crédito</text>
+  <text x="726" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Planejar</text>
+
+  <!-- ======================================================================= -->
+  <!-- PHONE 3 (x=814..1158): ABA CRÉDITO (EMPRÉSTIMOS & FINANCIAMENTOS)       -->
+  <!-- ======================================================================= -->
+  <rect x="814" y="54" width="344" height="572" rx="34" fill="#111A2B" stroke="#2B3F5C" stroke-width="2" />
+  <rect x="824" y="64" width="324" height="552" rx="26" fill="#070D1A" />
+  <circle cx="986" cy="77" r="4.5" fill="#020409" stroke="#1E293B" stroke-width="1" />
+  <text x="844" y="81" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">09:41</text>
+  <rect x="1110" y="73" width="16" height="8" rx="2" fill="none" stroke="#94A3B8" stroke-width="1" />
+  <rect x="1112" y="75" width="11" height="4" rx="1" fill="#3CE6A0" />
+
+  <!-- Mobile AppBar: Crédito -->
+  <text x="840" y="108" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Crédito</text>
+  <rect x="1050" y="95" width="36" height="18" rx="9" fill="#0A2823" stroke="#3CE6A0" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="1060" cy="104" r="3" fill="#3CE6A0" />
+  <text x="1067" y="107.5" fill="#3CE6A0" font-family="Consolas, monospace" font-size="8.5" font-weight="700">Sync</text>
+  <circle cx="1101" cy="104" r="5" fill="none" stroke="#A7B7D9" stroke-width="1.3" />
+  <circle cx="1123" cy="104" r="5.5" fill="none" stroke="#A7B7D9" stroke-width="1.3" />
+
+  <!-- 1. CreditoScreen Segmented Toggle: [ Empréstimos | Financiamentos ] -->
+  <rect x="836" y="120" width="300" height="30" rx="9" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <text x="911" y="139" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="10.5">Empréstimos</text>
+  <rect x="986" y="122" width="148" height="26" rx="7" fill="#162D4C" />
+  <text x="1060" y="139" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Financiamentos</text>
+
+  <!-- 2. Real FinanciamentosScreen Plan Card -->
+  <rect x="836" y="160" width="300" height="214" rx="14" fill="url(#heroGrad)" stroke="#6CE6FF" stroke-opacity="0.32" stroke-width="1.1" />
+  <text x="850" y="182" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Apartamento Residencial</text>
+  <text x="1122" y="182" text-anchor="end" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="14">›</text>
+
+  <!-- StatusBadges Wrap -->
+  <rect x="850" y="192" width="82" height="18" rx="9" fill="#0A2823" />
+  <text x="891" y="204.5" text-anchor="middle" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="8.8" font-weight="700">Em andamento</text>
+
+  <rect x="938" y="192" width="88" height="18" rx="9" fill="#162238" />
+  <text x="982" y="204.5" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="8.8" font-weight="600">Imóvel na planta</text>
+
+  <rect x="1032" y="192" width="72" height="18" rx="9" fill="#122B49" />
+  <text x="1068" y="204.5" text-anchor="middle" fill="#6CE6FF" font-family="Consolas, monospace" font-size="8.8" font-weight="700">SAC • 420m</text>
+
+  <rect x="850" y="215" width="96" height="18" rx="9" fill="#3A2A05" />
+  <text x="898" y="227.5" text-anchor="middle" fill="#FFC857" font-family="'Segoe UI', sans-serif" font-size="8.8" font-weight="700">🔒 Taxa travada</text>
+
+  <rect x="952" y="215" width="112" height="18" rx="9" fill="#1F1638" />
+  <text x="1008" y="227.5" text-anchor="middle" fill="#B388FF" font-family="'Segoe UI', sans-serif" font-size="8.8" font-weight="600">Obra: INCC / TR</text>
+
+  <!-- 3 Metrics: Valor do bem, Financiado, Previsão de entrega -->
+  <text x="850" y="253" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Valor do bem</text>
+  <text x="850" y="269" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 480.000</text>
+
+  <text x="954" y="253" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Financiado</text>
+  <text x="954" y="269" fill="#FFC857" font-family="Consolas, monospace" font-size="11.5" font-weight="700">R$ 384.000</text>
+
+  <text x="1054" y="253" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.2">Entrega obra</text>
+  <text x="1054" y="269" fill="#F8FAFC" font-family="Consolas, monospace" font-size="11.5" font-weight="700">out/2027</text>
+
+  <text x="850" y="294" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="10">Juros de Obra recalibrado:</text>
+  <text x="1122" y="294" text-anchor="end" fill="#6CE6FF" font-family="Consolas, monospace" font-size="11" font-weight="700">R$ 1.640,25/mês</text>
+
+  <line x1="850" y1="308" x2="1122" y2="308" stroke="#1E3350" stroke-width="1" />
+
+  <!-- SwitchListTile: Refletir no Fluxo de Caixa -->
+  <text x="850" y="333" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="10.8" font-weight="600">Refletir no Fluxo de Caixa</text>
+  <rect x="1088" y="320" width="34" height="18" rx="9" fill="#14533C" stroke="#3CE6A0" stroke-width="1" />
+  <circle cx="1113" cy="329" r="6.5" fill="#3CE6A0" />
+
+  <text x="850" y="358" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">✓ Contrato PDF lido localmente • Precisão Decimal</text>
+
+  <!-- 3. Amortização Extra & Índices BCB SGS Card -->
+  <rect x="836" y="384" width="300" height="166" rx="14" fill="#0C1628" stroke="#1E3350" stroke-width="1" />
+  <text x="850" y="406" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="11.8" font-weight="700">Simulador Amortizar vs. Investir</text>
+  <text x="850" y="424" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.8">Aporte extra de R$ 15.000,00 no saldo devedor:</text>
+
+  <rect x="850" y="434" width="272" height="46" rx="10" fill="#091C1D" stroke="#3CE6A0" stroke-opacity="0.35" stroke-width="1" />
+  <text x="862" y="452" fill="#3CE6A0" font-family="'Segoe UI', sans-serif" font-size="10.2" font-weight="700">Redução de 19 parcelas no prazo SAC</text>
+  <text x="862" y="469" fill="#CBD5E1" font-family="Consolas, monospace" font-size="9.8">Economia projetada: R$ 34.820,00 em juros</text>
+
+  <text x="850" y="502" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Índices oficiais BCB SGS sincronizados:</text>
+  <g font-family="Consolas, monospace" font-size="9" font-weight="700" text-anchor="middle">
+    <rect x="850" y="512" width="46" height="20" rx="6" fill="#11223A" />
+    <text x="873" y="525.5" fill="#6CE6FF">CDI</text>
+    <rect x="902" y="512" width="52" height="20" rx="6" fill="#11223A" />
+    <text x="928" y="525.5" fill="#6CE6FF">Selic</text>
+    <rect x="960" y="512" width="42" height="20" rx="6" fill="#11223A" />
+    <text x="981" y="525.5" fill="#6CE6FF">TR</text>
+    <rect x="1008" y="512" width="50" height="20" rx="6" fill="#11223A" />
+    <text x="1033" y="525.5" fill="#6CE6FF">INCC</text>
+    <rect x="1064" y="512" width="50" height="20" rx="6" fill="#11223A" />
+    <text x="1089" y="525.5" fill="#6CE6FF">IPCA</text>
+  </g>
+
+  <!-- Floating Action Button (+) -->
+  <rect x="1098" y="516" width="34" height="34" rx="11" fill="#6CE6FF" />
+  <text x="1115" y="539" text-anchor="middle" fill="#06101E" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="800">+</text>
+
+  <!-- Mobile Bottom NavigationBar (Crédito Active) -->
+  <rect x="824" y="560" width="324" height="56" fill="#0A1324" />
+  <line x1="824" y1="560" x2="1148" y2="560" stroke="#182942" stroke-width="1" />
+  <rect x="1025" y="568" width="48" height="22" rx="11" fill="#132A46" />
+  <text x="1049" y="583" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="800">•</text>
+  <text x="860" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Início</text>
+  <text x="923" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Extrato</text>
+  <text x="986" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Cartões</text>
+  <text x="1049" y="604" text-anchor="middle" fill="#6CE6FF" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">Crédito</text>
+  <text x="1112" y="604" text-anchor="middle" fill="#A7B7D9" font-family="'Segoe UI', sans-serif" font-size="9.5">Planejar</text>
 </svg>

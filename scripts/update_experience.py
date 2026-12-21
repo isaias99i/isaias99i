@@ -79,14 +79,12 @@ def update_markdown_file(path: Path, pt_text: str, en_text: str, badge_url: str)
         flags=re.DOTALL,
     )
     updated = re.sub(
-        r"<!-- EXP_BADGE -->.*?<!-- /EXP_BADGE -->",
+        r'<img id="exp-badge"[^>]*/>',
         (
-            "<!-- EXP_BADGE -->"
-            f"![Experiência como Desenvolvedor: {pt_text} (desde 02/2022)]({badge_url})"
-            "<!-- /EXP_BADGE -->"
+            f'<img id="exp-badge" src="{badge_url}" '
+            f'alt="Experiência como Desenvolvedor: {pt_text} (desde 02/2022)" />'
         ),
         updated,
-        flags=re.DOTALL,
     )
     if updated != original:
         path.write_text(updated, encoding="utf-8")
