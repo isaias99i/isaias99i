@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Isaías Rosa — Full Stack & Backend Software Engineer (.NET 8 · C# · React · TypeScript · SQL Server · Flutter · Docker)" width="100%" />
+<img src="./assets/banner.svg" alt="Isaías Rosa — Full Stack & Backend Software Engineer (.NET 10 · C# · React · TypeScript · SQL Server · Flutter · Docker)" width="100%" />
 
 <br />
 
@@ -38,8 +38,8 @@
 
 - **Perfil:** Bacharel em **Engenharia da Computação (UNIFACS)** e Engenheiro de Software Full Stack baseado em **Salvador, BA**.
 - **Tempo de Experiência:** **<!-- EXP_PT -->4 anos e 10 meses<!-- /EXP_PT -->** como desenvolvedor de software (desde **`02/2022`**, atualizado automaticamente), com forte base em **C# / .NET**, **React & TypeScript** e aplicações multiplataforma em **Flutter**.
-- **Atribuições Principais:** Arquitetura de **APIs REST escaláveis**, **Clean Architecture**, tuning de performance em **SQL Server**, integrações corporativas/logísticas (**EDI/EDIFACT, ZPL, TOTVS, Power Platform**) e containers (**Docker / Kubernetes**).
-- **Impacto Mensurável:** Redução de consulta crítica em produção de **20 minutos para 2 segundos (~600x)**, automação de integrações B2B estratégicas e engenharia da plataforma financeira *Offline-First* **Aurora Financeiro**.
+- **Atribuições Principais:** Criação de **APIs REST escaláveis e robôs autônomos em `.NET 10`**, **modernização e migração completa de legados (`.NET Framework 4.7.2`, `.NET Core 3.1` e `.NET 8` → `.NET 10`)**, **Clean Architecture**, tuning em **SQL Server**, integrações críticas (**EDI/EDIFACT, ZPL, TOTVS, Power Platform**) e containers (**Docker / Kubernetes**).
+- **Impacto Mensurável:** Padronização do parque de sistemas em **`.NET 10`**, redução de consulta crítica em produção de **20 minutos para 2 segundos (~600x)** e engenharia da plataforma financeira *Offline-First* **Aurora Financeiro**.
 - 📄 **Currículo Completo:** [**Ler Currículo em Português →**](./docs/CURRICULO_PT.md)
 
 </td>
@@ -47,8 +47,8 @@
 
 - **Profile:** **B.Eng. in Computer Engineering (UNIFACS)** and Full Stack Software Engineer based in **Salvador, Brazil**.
 - **Developer Experience:** **<!-- EXP_EN -->4 years and 10 months<!-- /EXP_EN -->** building production software (since **`02/2022`**, auto-updated monthly), specializing in **C# / .NET**, **React & TypeScript**, and cross-platform **Flutter** engineering.
-- **Core Responsibilities:** Designing **scalable REST APIs**, **Clean Architecture**, **SQL Server** performance optimization, mission-critical enterprise & logistics integrations (**EDI/EDIFACT, ZPL, ERP APIs, Power Platform**), and **Docker / Kubernetes** workloads.
-- **Measurable Impact:** Slashed a critical production SQL query from **20 minutes to 2 seconds (~600x speedup)**, built high-reliability B2B partner pipelines, and architected the *Offline-First* **Aurora Financeiro** platform.
+- **Core Responsibilities:** Building **scalable REST APIs and autonomous bots/workers in `.NET 10`**, driving **full platform migrations (`.NET Framework 4.7.2`, `.NET Core 3.1`, and `.NET 8` → `.NET 10`)**, **Clean Architecture**, **SQL Server** tuning, enterprise integrations (**EDI/EDIFACT, ZPL, ERP APIs, Power Platform**), and **Docker / Kubernetes**.
+- **Measurable Impact:** Consolidated legacy and modern workloads onto **`.NET 10`**, slashed a critical production SQL query from **20 minutes to 2 seconds (~600x speedup)**, and architected the *Offline-First* **Aurora Financeiro** platform.
 - 📄 **Full Resume:** [**View Resume in English →**](./docs/RESUME_EN.md)
 
 </td>
@@ -62,7 +62,7 @@
 
 | Domínio / Layer | Tecnologias & Ferramentas / Technologies & Tools |
 | :--- | :--- |
-| **Back-End & Architecture** | ![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Web%20API-5C2D91?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0F172A?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-1E293B?style=flat-square) |
+| **Back-End & Architecture** | ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET 8 / Core / 4.7.2](https://img.shields.io/badge/.NET%208%20%C2%B7%20Core%203.1%20%C2%B7%204.7.2-6D28D9?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Autonomous Bots & Workers](https://img.shields.io/badge/Autonomous%20Bots%20%26%20Workers-0284C7?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Web%20API-5C2D91?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0F172A?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-1E293B?style=flat-square) |
 | **Front-End & Mobile** | ![React](https://img.shields.io/badge/React%2018%2F19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
 | **Databases & Offline-First** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase%20(FORCE%20RLS%20%2F%20RPC)-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![SQLite / Drift WASM](https://img.shields.io/badge/Drift%20%2F%20SQLite%20WASM-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 | **DevOps, Cloud & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
@@ -84,18 +84,18 @@
 
 ### **Full Stack Software Developer · Intralog**
 `Fev 2026 – Presente` · *Salvador, BA*
-- Desenvolvimento full-stack de sistemas corporativos e logísticos com **.NET 8, C#, React, TypeScript, SQL Server e Docker** sob **Clean Architecture**.
-- **Destaque:** Redesenho da estratégia de carregamento de dados em consulta crítica, reduzindo o tempo de **20 minutos para 2 segundos**.
-- Suporte arquitetural de back-end para o time de front-end, acelerando entregas e alinhando contratos de APIs.
+- Criação de novas **APIs REST escaláveis e robôs autônomos** em **`.NET 10` e `C#`**, integrados a interfaces modernas em **React e TypeScript**, **SQL Server** e **Docker** sob **Clean Architecture**.
+- **Modernização para `.NET 10`:** Upgrade e migração completa dos projetos existentes em **`.NET Framework 4.7.2`, `.NET Core 3.1` e `.NET 8` para `.NET 10`**, unificando runtime, segurança e manutenibilidade.
+- **Performance & Colaboração:** Redução de consulta crítica de **20 minutos para 2 segundos (~600x)** e suporte arquitetural de back-end acelerando entregas do front-end.
 
 </td>
 <td valign="top">
 
 ### **Full Stack Software Developer · Intralog**
 `Feb 2026 – Present` · *Salvador, Brazil*
-- Full-stack engineering of enterprise and logistics systems using **.NET 8, C#, React, TypeScript, SQL Server, and Docker** following **Clean Architecture**.
-- **Highlight:** Redesigned the data-loading strategy on a critical production query, cutting runtime from **20 minutes to 2 seconds**.
-- Cross-layer backend enablement for the front-end team, speeding up feature delivery and API contract clarity.
+- Designing and building new **scalable REST APIs and autonomous automation bots/workers** in **`.NET 10` and `C#`**, paired with **React, TypeScript, SQL Server, and Docker** under **Clean Architecture**.
+- **`.NET 10` Platform Migration:** Executed end-to-end upgrades and migrations of existing workloads across **`.NET Framework 4.7.2`, `.NET Core 3.1`, and `.NET 8` onto `.NET 10`**, modernizing runtime performance and security.
+- **Performance & Enablement:** Slashed a critical production SQL query from **20 minutes to 2 seconds (~600x)** and provided backend architectural support accelerating front-end delivery.
 
 </td>
 </tr>
@@ -225,7 +225,8 @@ flowchart LR
 
 | Desafio / Challenge | Solução de Engenharia (PT-BR) | Engineering Solution (EN) |
 | :--- | :--- | :--- |
-| **⚡ SQL Tuning `20m → 2s`**<br>`SQL Server` · `.NET 8` | Repensou a estratégia de carregamento e consulta de dados em carga crítica de produção, reduzindo o tempo de resposta em **~99,8% (~600x mais rápido)**. | Rethought the data-loading and SQL execution strategy on a production bottleneck, cutting response time by **~99.8% (~600x speedup)**. |
+| **🔄 Migração para `.NET 10` & Robôs**<br>`.NET 4.7.2 / Core 3.1 / 8 → .NET 10` | Migrou projetos legados e modernos (`.NET Framework 4.7.2`, `.NET Core 3.1` e `.NET 8`) para **`.NET 10`**, além de arquitetar novas **APIs e robôs autônomos** de operação contínua. | Migrated legacy and modern systems (`.NET Framework 4.7.2`, `.NET Core 3.1`, and `.NET 8`) to **`.NET 10`**, while building new **`.NET 10` APIs and autonomous bots/workers**. |
+| **⚡ SQL Tuning `20m → 2s`**<br>`SQL Server` · `.NET 10 / .NET 8` | Repensou a estratégia de carregamento e consulta de dados em carga crítica de produção, reduzindo o tempo de resposta em **~99,8% (~600x mais rápido)**. | Rethought the data-loading and SQL execution strategy on a production bottleneck, cutting response time by **~99.8% (~600x speedup)**. |
 | **🔗 Integrações B2B & EDI**<br>`.NET 8` · `EDIFACT` · `REST` | Projetou pipelines resilientes para leitura, validação, envio e retenção de arquivos com parceiros logísticos estratégicos e APIs corporativas (**TOTVS**). | Architected resilient ingestion, validation, transmission, and archival pipelines for strategic logistics partners, **EDIFACT**, and **TOTVS** ERP APIs. |
 | **🏷️ Motor Térmico `Base64 → ZPL`**<br>`C#` · `ZPL` · `Multithreading` | Reestruturou a conversão gráfica de etiquetas logísticas para impressoras térmicas monocromáticas, eliminando gargalos físicos de expedição. | Re-engineered graphical label conversion to Zebra Programming Language (**ZPL**) for monochrome warehouse printers, stabilizing dispatch operations. |
 | **💰 Finanças Offline-First ACID**<br>`Flutter` · `Supabase` · `WASM` | Construiu motor financeiro multi-tenant 100% em centavos inteiros/`Decimal`, com `FORCE RLS`, FKs compostas, 6 RPCs `PL/pgSQL`, Outbox idempotente e parser de PDF criptografado. | Built a multi-tenant financial engine using strict integer-cent/`Decimal` math, PostgreSQL `FORCE RLS`, composite FKs, 6 ACID RPCs, Outbox sync, and encrypted PDF parsing. |

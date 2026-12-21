@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Isaías Rosa — Full Stack &amp; Backend Software Engineer</title>
-  <desc id="bannerDesc">Software Engineer specialized in .NET 8, C#, React, TypeScript, SQL Server, Flutter, Docker, Kubernetes, and Clean Architecture. Developer since 02/2022.</desc>
+  <desc id="bannerDesc">Software Engineer specialized in .NET 10, .NET 8, C#, Autonomous Bots/Workers, Legacy Modernization (.NET Framework 4.7.2 &amp; .NET Core 3.1 to .NET 10), React, TypeScript, SQL Server, Flutter, Docker, Kubernetes, and Clean Architecture. Developer since 02/2022.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -51,21 +51,21 @@
   <!-- Name & Headline -->
   <text x="56" y="124" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Isaías Rosa</text>
   <text x="56" y="164" fill="url(#accentText)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">Full Stack &amp; Backend Software Engineer</text>
-  <text x="56" y="198" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">B.Eng. in Computer Engineering (UNIFACS)  •  Scalable APIs, Integrations &amp; Product Architecture</text>
+  <text x="56" y="198" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="400">B.Eng. Computer Engineering (UNIFACS)  •  .NET 10 APIs, Autonomous Bots &amp; Legacy Modernization</text>
 
   <!-- Tech Stack Pills -->
   <g font-family="Consolas, 'Cascadia Code', 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="600" text-anchor="middle">
-    <rect x="56" y="236" width="114" height="34" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
-    <text x="113" y="257.5" fill="#E0F2FE">.NET 8 / C#</text>
+    <rect x="56" y="236" width="120" height="34" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="116" y="257.5" fill="#E0F2FE">.NET 10 / C#</text>
 
-    <rect x="180" y="236" width="118" height="34" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
-    <text x="239" y="257.5" fill="#E0F2FE">React · TS</text>
+    <rect x="186" y="236" width="116" height="34" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="244" y="257.5" fill="#E0F2FE">React · TS</text>
 
-    <rect x="308" y="236" width="116" height="34" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" />
-    <text x="366" y="257.5" fill="#E0E7FF">SQL Server</text>
+    <rect x="312" y="236" width="114" height="34" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="369" y="257.5" fill="#E0E7FF">SQL Server</text>
 
-    <rect x="434" y="236" width="90" height="34" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" />
-    <text x="479" y="257.5" fill="#E0E7FF">Flutter</text>
+    <rect x="436" y="236" width="88" height="34" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="480" y="257.5" fill="#E0E7FF">Flutter</text>
 
     <rect x="534" y="236" width="126" height="34" rx="8" fill="#0F172A" stroke="#3CE6A0" stroke-opacity="0.45" stroke-width="1.2" />
     <text x="597" y="257.5" fill="#D1FAE5">Docker · K8s</text>
@@ -87,6 +87,6 @@
 
   <line x1="862" y1="190" x2="1118" y2="190" stroke="#1E293B" stroke-width="1.5" />
 
-  <text x="862" y="226" fill="#3CE6A0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">APIs · EDI · SaaS · Mobile</text>
-  <text x="862" y="248" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="500">Enterprise Integrations &amp; Aurora Suite</text>
+  <text x="862" y="226" fill="#3CE6A0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="800">.NET 4.7.2 → .NET 10</text>
+  <text x="862" y="248" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="500">APIs, Autonomous Bots &amp; Full Migration</text>
 </svg>

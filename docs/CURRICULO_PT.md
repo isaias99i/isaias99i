@@ -1,6 +1,6 @@
 # Isaías Carlos Silva Rosa
 
-**Engenheiro de Software Full Stack (.NET 8 · C# · React · TypeScript · SQL Server · Flutter · Docker)**  
+**Engenheiro de Software Full Stack (.NET 10 · C# · React · TypeScript · SQL Server · Flutter · Docker)**  
 📍 Salvador, Bahia, Brasil  
 📧 [isaiascarlos99i@hotmail.com](mailto:isaiascarlos99i@hotmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/isa%C3%ADas-rosa-928785173/) · 🐙 [github.com/isaias99i](https://github.com/isaias99i)
 
@@ -12,13 +12,13 @@
 
 Bacharel em **Engenharia da Computação (UNIFACS)** e Engenheiro de Software Full Stack com **<!-- EXP_PT -->4 anos e 10 meses<!-- /EXP_PT --> de experiência como desenvolvedor** (desde `02/2022`), atuando fortemente em back-end com **C# e .NET**, em front-end moderno com **React, TypeScript, Tailwind CSS e DaisyUI** e em arquitetura multiplataforma com **Flutter**.
 
-Especializado no desenvolvimento de **APIs REST escaláveis**, **integração de sistemas corporativos e logísticos**, **otimização de performance em banco de dados** e **Clean Architecture**. Contribuições técnicas consistentemente pautadas por código limpo, segurança de software, automação e entrega contínua de valor ao negócio.
+Especializado no desenvolvimento de **APIs REST escaláveis e robôs autônomos em .NET 10**, **modernização e migração ponta a ponta de sistemas legados (`.NET Framework 4.7.2`, `.NET Core 3.1` e `.NET 8` → `.NET 10`)**, **integração de sistemas corporativos e logísticos**, **otimização de performance em banco de dados** e **Clean Architecture**. Contribuições técnicas consistentemente pautadas por código limpo, segurança de software, automação e entrega contínua de valor ao negócio.
 
 ---
 
 ## Principais Competências Técnicas
 
-- **Back-End & Arquitetura:** `.NET 8`, `C#`, `.NET Core 3.1`, `.NET Framework (4.5–4.8)`, `ASP.NET Web API`, `REST APIs`, `Clean Architecture`, `Microsserviços`, `Multithreading`, `Design Patterns`
+- **Back-End & Arquitetura:** `.NET 10`, `.NET 8`, `C#`, `.NET Core 3.1`, `.NET Framework (4.5–4.8 / 4.7.2)`, `Worker Services / Robôs Autônomos`, `Modernização & Migração de Legados`, `ASP.NET Web API`, `REST APIs`, `Clean Architecture`, `Microsserviços`, `Multithreading`, `Design Patterns`
 - **Front-End & Mobile:** `React`, `TypeScript`, `Tailwind CSS`, `DaisyUI`, `Flutter`, `Dart`, `Design Systems`
 - **Banco de Dados & Persistência:** `SQL Server` (modelagem e tuning de performance), `PostgreSQL / Supabase (FORCE RLS, PL/pgSQL)`, `SQLite / Drift (Offline-First & WebAssembly)`
 - **DevOps, Cloud & Automação:** `Docker`, `Kubernetes`, `.NET no Azure`, `Git`, `GitHub Actions`, `Power Automate`, `Power Apps`, `Cypress`
@@ -31,10 +31,11 @@ Especializado no desenvolvimento de **APIs REST escaláveis**, **integração de
 ### **Full Stack Software Developer** — Intralog
 *Fevereiro de 2026 – Presente · Salvador, Bahia, Brasil*
 
-- Desenvolvimento e evolução de aplicações full-stack críticas combinando APIs escaláveis em `.NET 8` e `C#` com interfaces em `React` e `TypeScript`.
+- Arquitetura e desenvolvimento de novas **APIs REST escaláveis e robôs autônomos de processamento** diretamente em **`.NET 10` e `C#`**, integrados a interfaces modernas em `React` e `TypeScript`.
+- **Modernização & Upgrade de Plataforma (`.NET 10`):** Condução da migração e atualização completa dos projetos existentes em **`.NET Framework 4.7.2`, `.NET Core 3.1` e `.NET 8` para `.NET 10`**, unificando runtime, segurança, observabilidade e performance de todo o ecossistema.
 - **Destaque de Performance:** Otimização de uma consulta crítica de longa duração de **20 minutos para 2 segundos** (~600x mais rápida) ao repensar a estratégia de carregamento e acesso aos dados.
 - **Colaboração entre Camadas:** Suporte técnico direto de back-end para o time de front-end, acelerando o ciclo de entregas e elevando a clareza de contratos entre camadas.
-- **Stack:** `.NET 8`, `C#`, `React`, `TypeScript`, `SQL Server`, `Docker`, `Clean Architecture`, `REST APIs`, `Git`.
+- **Stack:** `.NET 10`, `.NET 8`, `.NET Core 3.1`, `.NET Framework 4.7.2`, `C#`, `Worker Services / Robôs Autônomos`, `React`, `TypeScript`, `SQL Server`, `Docker`, `Clean Architecture`, `REST APIs`, `Git`.
 
 ### **Software Engineer** — Aurora Tech Advisors
 *Janeiro de 2025 – Fevereiro de 2026 · Brasil*
