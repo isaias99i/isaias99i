@@ -1,0 +1,37 @@
+name: Update Developer Experience Counter
+
+on:
+  schedule:
+    # Runs automatically at 06:00 UTC (03:00 BRT) on the 1st of every month
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-experience:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Recalculate experience since 02/2022
+        run: python scripts/update_experience.py
+
+      - name: Commit and push if experience counter changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add README.md assets/banner.svg docs/CURRICULO_PT.md docs/RESUME_EN.md
+            git commit -m "chore: auto-update developer experience duration (since 02/2022)"
+            git push
+          else
+            echo "Experience counter is already up to date."
+          fi

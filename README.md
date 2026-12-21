@@ -4,16 +4,17 @@
 
 <br />
 
+<!-- EXP_BADGE -->![Experiência como Desenvolvedor: 4 anos e 10 meses (desde 02/2022)](https://img.shields.io/badge/Experi%C3%AAncia_Dev-4_anos_e_10_meses_(desde_02%2F2022)-0EA5E9?style=for-the-badge&logo=clockify&logoColor=white)<!-- /EXP_BADGE -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Isa%C3%ADas_Rosa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isa%C3%ADas-rosa-928785173/)
 [![Hotmail](https://img.shields.io/badge/Hotmail-isaiascarlos99i%40hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:isaiascarlos99i@hotmail.com)
 [![Currículo PT-BR](https://img.shields.io/badge/Curr%C3%ADculo-Portugu%C3%AAs_(PT--BR)-10B981?style=for-the-badge&logo=readthedocs&logoColor=white)](./docs/CURRICULO_PT.md)
 [![Resume EN](https://img.shields.io/badge/Resume-English_(EN)-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white)](./docs/RESUME_EN.md)
-[![Website](https://img.shields.io/badge/Portal-Ponto_de_Alavanca-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://isaias99i.github.io)
 
 <p align="center">
   <a href="#resumo">⚡ Resumo / Summary</a> •
   <a href="#stacks">🛠️ Stacks</a> •
   <a href="#experiencia">💼 Experiência / Work</a> •
+  <a href="#aurora-financeiro">💎 Aurora Financeiro</a> •
   <a href="#desafios">🏆 Desafios / Challenges</a> •
   <a href="#projetos">🚀 Projetos / Projects</a> •
   <a href="#formacao">🎓 Formação / Education</a> •
@@ -36,18 +37,18 @@
 <td valign="top">
 
 - **Perfil:** Bacharel em **Engenharia da Computação (UNIFACS)** e Engenheiro de Software Full Stack baseado em **Salvador, BA**.
-- **Experiência:** **4+ anos** em back-end com **C# e .NET** e **2+ anos** em front-end moderno com **React e TypeScript**, além de apps multiplataforma em **Flutter**.
-- **Atribuições Principais:** Arquitetura de **APIs REST escaláveis**, **Clean Architecture**, otimização de consultas críticas em **SQL Server**, integrações corporativas/logísticas (**EDI/EDIFACT, ZPL, TOTVS, Power Platform**) e containers (**Docker / Kubernetes**).
-- **Impacto Mensurável:** Redução de consulta de produção de **20 minutos para 2 segundos (~600x)**, automação de integrações B2B estratégicas e criação da suíte multiplataforma **Aurora**.
+- **Tempo de Experiência:** **<!-- EXP_PT -->4 anos e 10 meses<!-- /EXP_PT -->** como desenvolvedor de software (desde **`02/2022`**, atualizado automaticamente), com forte base em **C# / .NET**, **React & TypeScript** e aplicações multiplataforma em **Flutter**.
+- **Atribuições Principais:** Arquitetura de **APIs REST escaláveis**, **Clean Architecture**, tuning de performance em **SQL Server**, integrações corporativas/logísticas (**EDI/EDIFACT, ZPL, TOTVS, Power Platform**) e containers (**Docker / Kubernetes**).
+- **Impacto Mensurável:** Redução de consulta crítica em produção de **20 minutos para 2 segundos (~600x)**, automação de integrações B2B estratégicas e engenharia da plataforma financeira *Offline-First* **Aurora Financeiro**.
 - 📄 **Currículo Completo:** [**Ler Currículo em Português →**](./docs/CURRICULO_PT.md)
 
 </td>
 <td valign="top">
 
 - **Profile:** **B.Eng. in Computer Engineering (UNIFACS)** and Full Stack Software Engineer based in **Salvador, Brazil**.
-- **Experience:** **4+ years** building **C# / .NET** backend systems and **2+ years** crafting **React & TypeScript** interfaces, alongside cross-platform **Flutter** apps.
-- **Core Responsibilities:** Designing **scalable REST APIs**, **Clean Architecture**, **SQL Server** query tuning, mission-critical enterprise & logistics integrations (**EDI/EDIFACT, ZPL, ERP APIs, Power Platform**), and **Docker / Kubernetes** workloads.
-- **Measurable Impact:** Slashed a critical production SQL workload from **20 minutes to 2 seconds (~600x speedup)**, built high-reliability B2B partner pipelines, and created the **Aurora** product suite.
+- **Developer Experience:** **<!-- EXP_EN -->4 years and 10 months<!-- /EXP_EN -->** building production software (since **`02/2022`**, auto-updated monthly), specializing in **C# / .NET**, **React & TypeScript**, and cross-platform **Flutter** engineering.
+- **Core Responsibilities:** Designing **scalable REST APIs**, **Clean Architecture**, **SQL Server** performance optimization, mission-critical enterprise & logistics integrations (**EDI/EDIFACT, ZPL, ERP APIs, Power Platform**), and **Docker / Kubernetes** workloads.
+- **Measurable Impact:** Slashed a critical production SQL query from **20 minutes to 2 seconds (~600x speedup)**, built high-reliability B2B partner pipelines, and architected the *Offline-First* **Aurora Financeiro** platform.
 - 📄 **Full Resume:** [**View Resume in English →**](./docs/RESUME_EN.md)
 
 </td>
@@ -61,10 +62,10 @@
 
 | Domínio / Layer | Tecnologias & Ferramentas / Technologies & Tools |
 | :--- | :--- |
-| **Back-End & Architecture** | ![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Web%20API-5C2D91?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0F172A?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-1E293B?style=flat-square) |
+| **Back-End & Architecture** | ![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Web%20API-5C2D91?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0F172A?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-1E293B?style=flat-square) |
 | **Front-End & Mobile** | ![React](https://img.shields.io/badge/React%2018%2F19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **Databases & Persistence** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase%20(RLS%20%2F%20RPC)-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![SQLite / Drift](https://img.shields.io/badge/SQLite%20%2F%20Drift%20(Offline--First)-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| **DevOps, Cloud & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
+| **Databases & Offline-First** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase%20(FORCE%20RLS%20%2F%20RPC)-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![SQLite / Drift WASM](https://img.shields.io/badge/Drift%20%2F%20SQLite%20WASM-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **DevOps, Cloud & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | **Integrations, QA & Engines** | ![REST APIs](https://img.shields.io/badge/REST%20APIs-0284C7?style=flat-square) ![EDIFACT EDI](https://img.shields.io/badge/EDIFACT%20(EDI)-334155?style=flat-square) ![ZPL](https://img.shields.io/badge/ZPL%20Thermal%20Printing-475569?style=flat-square) ![Power Platform](https://img.shields.io/badge/Power%20Automate%20%26%20Apps-742774?style=flat-square) ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white) ![Godot 4 .NET](https://img.shields.io/badge/Godot%204%20(.NET)-478CBF?style=flat-square&logo=godotengine&logoColor=white) |
 
 ---
@@ -145,7 +146,7 @@
 <td valign="top">
 
 ### **Junior Software Engineer · Intralog** *(TPC Logística)*
-`Jan 2022 – Jun 2024` · *Salvador, BA*
+`Fev 2022 – Jun 2024` · *Salvador, BA*
 - Desenvolvimento e manutenção de ferramentas internas, APIs REST, componentes web e rotinas concorrentes (**Multithreading**) em **.NET Core 3.1 / .NET Framework** e **EDIFACT (EDI)**.
 - **Projeto-Chave:** Redesenho completo da conversão de etiquetas (**Base64 → ZPL**), eliminando falhas em impressoras térmicas monocromáticas na operação logística.
 - Hardening proativo de segurança e estabilidade nos sistemas internos.
@@ -154,7 +155,7 @@
 <td valign="top">
 
 ### **Junior Software Engineer · Intralog** *(TPC Logística)*
-`Jan 2022 – Jun 2024` · *Salvador, Brazil*
+`Feb 2022 – Jun 2024` · *Salvador, Brazil*
 - Built and maintained internal tools, REST APIs, web components, and concurrent backend routines (**Multithreading**) across **.NET Core 3.1 / .NET Framework** and **EDIFACT (EDI)**.
 - **Key Project:** Re-engineered warehouse label conversion (**Base64 → ZPL**), eliminating rendering failures on monochrome thermal logistics printers.
 - Proactively strengthened system stability, performance, and internal application security.
@@ -162,6 +163,60 @@
 </td>
 </tr>
 </table>
+
+---
+
+<a id="aurora-financeiro"></a>
+## 💎 Destaque de Arquitetura: Aurora Financeiro | Flagship Product Deep-Dive
+
+<div align="center">
+
+<img src="./assets/aurora-financeiro-showcase.svg" alt="Aurora Financeiro — Cockpit Neural Core, Grade Virtualizada, Financiamentos 420x e Arquitetura Offline-First" width="100%" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🇧🇷 Visão de Engenharia (PT-BR)
+Plataforma financeira pessoal, patrimonial e imobiliária **100% multi-tenant e Offline-First (Android + Web via `sqlite3.wasm`)**, projetada para substituir planilhas complexas sem abrir mão de rigor contábil:
+
+- **Precisão Contábil Zero-Float (`ADR-002`):** Todo cálculo opera em centavos inteiros (`Money(int cents)` + `Decimal` no Dart e `BIGINT` no PostgreSQL), separando estritamente `bank_cleared_cents` (saldo efetivado), `accounting_cash_cents` (caixa líquido de faturas abertas) e isolando `credit_inflow` para não inflar a Receita Real.
+- **Smart Import & Reconciliação (`CSV · OFX · PDF com Senha`):** Descriptografia local e extração espacial de faturas de cartão multi-emissor e contratos de financiamento em PDF, além de OFX 1.x/2.x e CSV, com deduplicação determinística por `SHA-256` em `Isolates` de background.
+- **Motor Imobiliário 420x & Índices BCB (`ADR-007`):** Simulação e acompanhamento `SAC / Price`, recalibração de **Juros de Obra**, tranches indexadas (`TR`, `INCC`, `IPCA`), boletos com snapshot imutável (`rate_locked`), comparador *Amortizar vs. Investir* e Edge Function sincronizando **11 séries oficiais do Banco Central (BCB SGS)** + rendimentos automáticos de contas (% CDI).
+- **Segurança em Profundidade (`ADR-003`):** `FORCE ROW LEVEL SECURITY` em 100% do schema, **FKs compostas `(user_id, id)` anti-cross-tenant**, `audit_log` *append-only*, `BiometricGate` e `FLAG_SECURE` no Android.
+
+</td>
+<td width="50%" valign="top">
+
+### 🇺🇸 Engineering Deep-Dive (EN)
+A **100% multi-tenant, Offline-First personal finance, wealth, and mortgage platform (Android + Web via `sqlite3.wasm` Web Worker)** engineered as a true spreadsheet-killer with strict accounting invariants:
+
+- **Zero-Float Monetary Engine (`ADR-002`):** Every calculation runs on exact integer cents (`Money(int cents)` + `Decimal` in Dart and `BIGINT` in PostgreSQL), strictly separating cleared bank liquidity from net accounting cash (net of open card invoices) while isolating `credit_inflow` from Real Income.
+- **Smart Statement Import & Reconciliation (`CSV · OFX · Encrypted PDF`):** Local PDF decryption and spatial parsing for multi-issuer credit card invoices and mortgage contracts alongside OFX 1.x/2.x and CSV, backed by deterministic `SHA-256` deduplication inside background `Isolates`.
+- **420-Installment Mortgage Engine & Central Bank Sync (`ADR-007`):** `SAC / Price` schedules, construction-phase interest (*juros de obra*) recalibration, `TR`/`INCC` tranches, `rate_locked` bill snapshots, *Prepay vs. Invest* comparator, and a Deno Edge Function syncing **11 official Brazilian Central Bank (BCB SGS)** series + automatic daily account CDI yields.
+- **Defense-in-Depth Multi-Tenancy (`ADR-003`):** PostgreSQL `FORCE RLS` across every table, **anti-cross-tenant composite FKs `(user_id, id)`**, append-only `audit_log`, biometric lock, and Android `FLAG_SECURE`.
+
+</td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+  UI["Flutter UI (60/120 FPS)<br/>Cockpit · Virtualized Grid · Sandbox"] --> ISO["Background Isolates<br/>Zero-Float Money(cents) · PDF/OFX/CSV Parser"]
+  ISO --> DRIFT["Local Drift DB (20 Tables)<br/>Android SQLite / Web sqlite3.wasm"]
+  DRIFT <--> OUTBOX["Idempotent Sync Engine<br/>Outbox Backoff + Monotonic Delta-Pull"]
+  OUTBOX <--> SUPA["Supabase PostgreSQL 17<br/>FORCE RLS · Composite FKs · 6 ACID RPCs"]
+  BCB["BCB SGS API<br/>11 Economic Series (CDI · Selic · TR · INCC · IPCA)"] --> EDGE["Deno Edge Function<br/>pg_cron Daily Sync"] --> SUPA
+```
+
+| Métrica / Benchmark Homologado | Resultado Validado em Suíte Automatizada |
+| :--- | :--- |
+| **Precisão Aritmética** | `0.00` erro de ponto flutuante (`Money(int cents)` + `Decimal` / `BIGINT` + `NUMERIC(9,6)`) |
+| **Volume Local & Projeção (`stress_benchmark_test.dart`)** | **10.000+ lançamentos** no Drift + Analytics + Projeção 18m + Sandbox imutável |
+| **Performance de UI na Grade Web** | **5.000+ linhas virtualizadas** (`TableView.builder`) com edição inline/lote e navegação por teclado |
+| **Motor de Financiamento & Obra** | Contratos de até **420 parcelas (`SAC` / `Price`)** com `TR`/`INCC`, juros de obra e amortizações extras |
 
 ---
 
@@ -173,9 +228,9 @@
 | **⚡ SQL Tuning `20m → 2s`**<br>`SQL Server` · `.NET 8` | Repensou a estratégia de carregamento e consulta de dados em carga crítica de produção, reduzindo o tempo de resposta em **~99,8% (~600x mais rápido)**. | Rethought the data-loading and SQL execution strategy on a production bottleneck, cutting response time by **~99.8% (~600x speedup)**. |
 | **🔗 Integrações B2B & EDI**<br>`.NET 8` · `EDIFACT` · `REST` | Projetou pipelines resilientes para leitura, validação, envio e retenção de arquivos com parceiros logísticos estratégicos e APIs corporativas (**TOTVS**). | Architected resilient ingestion, validation, transmission, and archival pipelines for strategic logistics partners, **EDIFACT**, and **TOTVS** ERP APIs. |
 | **🏷️ Motor Térmico `Base64 → ZPL`**<br>`C#` · `ZPL` · `Multithreading` | Reestruturou a conversão gráfica de etiquetas logísticas para impressoras térmicas monocromáticas, eliminando gargalos físicos de expedição. | Re-engineered graphical label conversion to Zebra Programming Language (**ZPL**) for monochrome warehouse printers, stabilizing dispatch operations. |
-| **💰 Finanças Offline-First ACID**<br>`Flutter` · `Supabase` · `Drift` | Construiu motor financeiro multi-tenant 100% em centavos inteiros/`Decimal` (zero erro de `float`), com `RLS`, RPCs `PL/pgSQL`, Outbox idempotente e séries BCB SGS. | Built a multi-tenant financial engine using strict integer-cent/`Decimal` math (zero float drift), PostgreSQL `RLS`/RPCs, idempotent Outbox sync, and BCB economic series. |
+| **💰 Finanças Offline-First ACID**<br>`Flutter` · `Supabase` · `WASM` | Construiu motor financeiro multi-tenant 100% em centavos inteiros/`Decimal`, com `FORCE RLS`, FKs compostas, 6 RPCs `PL/pgSQL`, Outbox idempotente e parser de PDF criptografado. | Built a multi-tenant financial engine using strict integer-cent/`Decimal` math, PostgreSQL `FORCE RLS`, composite FKs, 6 ACID RPCs, Outbox sync, and encrypted PDF parsing. |
 | **🎨 Design System Multiplataforma**<br>`React 19` · `TypeScript` · `Flutter` | Criou pacotes gêmeos de UI sem dependências externas de runtime, com paridade 1:1 de tokens visuais, 3 temas escuros, acessibilidade e i18n (`pt/en/es/fr`). | Engineered twin zero-dependency UI packages across React/TS and Flutter with 1:1 token parity, 3 dark themes, reduced-motion accessibility, and 4-locale i18n. |
-| **🤖 Orquestração Local-First & IA**<br>`Python` · `FastAPI` · `C#` · `MCP` | Desenvolveu orquestradores multi-agentes com governança de CPU/RAM, sidecars nativos MCP OAuth 2.0 (Adobe Premiere) e automação de mídia com criptografia **DPAPI**. | Built local-first multi-agent orchestrators with CPU/RAM governors, OAuth 2.0 MCP native sidecars (Adobe Premiere), and **DPAPI**-secured media automation pipelines. |
+| **🤖 Orquestração Multi-Agentes & IA**<br>`Python` · `FastAPI` · `React 19` | Desenvolveu orquestrador local multi-workspace para times de agentes/CLIs de IA com governador de CPU/RAM e fábrica audiovisual multi-nicho protegida por **DPAPI**. | Built a local-first multi-workspace AI agent orchestrator with CPU/RAM governance and a multi-niche audiovisual production pipeline secured via Windows **DPAPI**. |
 
 ---
 
@@ -188,54 +243,36 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 💎 Aurora Financeiro `🔒 Private Product`
-`Flutter` · `Dart` · `Supabase (PostgreSQL + RLS + Edge Functions)` · `Drift`
-- **PT:** Plataforma financeira pessoal e imobiliária **Offline-First** (Android + Web), multi-tenant, motor `Money(int cents)` + `Decimal`, 6 RPCs ACID idempotentes, sincronização diária de 11 séries do Banco Central (BCB SGS), simulador SAC/Price (420x com TR/INCC) e grade virtualizada testada para 10.000+ lançamentos.
-- **EN:** **Offline-First** multi-tenant finance & mortgage platform (Android + Web) featuring exact integer-cent/`Decimal` math, ACID PostgreSQL RPCs, automated Central Bank index sync, SAC/Price amortization sandbox, and 10k-row virtualized data grids.
-
-</td>
-<td width="50%" valign="top">
-
 #### 🎨 Aurora Design System (Web & Flutter) `🔒 Private Packages`
 `React 18/19` · `TypeScript` · `CSS Variables` · `Flutter` · `Dart`
 - **PT:** Design system duplo (`aurora-design-system-web` e `aurora_design_system`) com **zero dependências de runtime**, paridade visual 1:1 entre Web e Mobile, 17 primitivos acessíveis, suporte a `prefers-reduced-motion` e internacionalização tipada em `pt`, `en`, `es` e `fr`.
 - **EN:** Twin zero-runtime-dependency design systems delivering 1:1 visual parity across React/TypeScript and Flutter, 17 accessible SaaS primitives, reduced-motion support, and typed 4-language i18n (`pt`, `en`, `es`, `fr`).
 
 </td>
+<td width="50%" valign="top">
+
+#### 🤖 AgentOps Hub `🔒 Private Tooling`
+`Python 3.12` · `FastAPI` · `React` · `TypeScript` · `SSE Telemetry`
+- **PT:** Orquestrador web local e *white-label* que auto-descobre repositórios Git, inicializa até 15 papéis de agentes de engenharia (*Tech Lead, Architect, QA, Backend, DevOps*) sobre múltiplas CLIs de IA e aplica governança autônoma de CPU/RAM, detecção de *stall* e logs em tempo real via SSE.
+- **EN:** Local *white-label* web orchestrator that auto-discovers Git workspaces, bootstraps 15 specialized engineering agent roles across multiple AI CLIs, and enforces autonomous CPU/RAM governance, stall recovery, and live SSE observability.
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🤖 AgentOps Hub & Edit-Link `🔒 Private Tooling`
-`Python 3.12` · `FastAPI` · `React` · `TypeScript` · `Cloudflare Workers` · `MCP`
-- **PT:** **AgentOps Hub:** orquestrador web local multi-workspace para múltiplos agentes e CLIs de IA com governador de CPU/RAM e telemetria SSE. **Edit-Link:** copiloto MCP OAuth 2.0 (PKCE) que conecta o **Adobe Premiere Pro** ao Gemini Web via painel CEP e sidecar nativo com backup/kill-switch.
-- **EN:** **AgentOps Hub:** local multi-workspace AI agent orchestrator with CPU/RAM resource governance and live SSE telemetry. **Edit-Link:** OAuth 2.0 (PKCE) MCP bridge linking **Adobe Premiere Pro** to Gemini Web via a CEP panel and native sidecar.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎬 AI YouTube Factory & [Ponto de Alavanca](https://isaias99i.github.io) `🌐 Live Portal`
+#### 🎬 AI YouTube Factory `🔒 Multi-Channel Desktop Engine`
 `Python` · `FastAPI` · `React 19` · `FFmpeg` · `Windows DPAPI` · `OAuth 2.0`
-- **PT:** Fábrica audiovisual desktop para produção automatizada e publicação assistida de vídeos educativos 16:9 e 9:16 no canal [**Ponto de Alavanca**](https://www.youtube.com/@PontodeAlavanca), com proteção criptográfica local DPAPI e portal público em [**isaias99i.github.io**](https://isaias99i.github.io).
-- **EN:** Desktop audiovisual automation pipeline for 16:9 and 9:16 educational videos powering [**Ponto de Alavanca**](https://www.youtube.com/@PontodeAlavanca), featuring Windows DPAPI OAuth token encryption and public governance portal at [**isaias99i.github.io**](https://isaias99i.github.io).
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📱 Suíte Aurora Mobile (`Atenção · Hábitos · Crescimento · Hidratação`)
-`Flutter` · `Kotlin/Android Native Channels` · `Firebase Auth & Firestore`
-- **PT:** Quatro aplicativos standalone focados em saúde digital e produtividade, incluindo coleta nativa Android de sessões de uso (`UsageStatsManager`), alarmes resilientes a reboot, i18n em 4 idiomas e sincronização em tempo real no Firestore.
-- **EN:** Four standalone mobile productivity & digital-wellbeing apps featuring native Android session tracking (`UsageStatsManager`), reboot-resilient alarms, 4-locale i18n, and real-time Cloud Firestore sync.
+- **PT:** Fábrica audiovisual desktop **multi-canal e multi-nicho** para criação automatizada de roteiro, mídia e renderização 16:9 (1080p) e 9:16 (Shorts/Reels/TikTok), com publicação assistida mediante aprovação humana e armazenamento local de credenciais OAuth criptografado via **Windows DPAPI**.
+- **EN:** **Multi-channel, multi-niche** desktop audiovisual factory automating scripting, rendering, and human-approved publishing across 16:9 (1080p) and 9:16 vertical formats, protecting per-channel OAuth tokens locally with **Windows DPAPI** encryption.
 
 </td>
 <td width="50%" valign="top">
 
-#### ♟️ Magic Chess `🔒 Game Engineering`
-`C#` · `.NET` · `Godot 4 .NET` · `Minimax Alpha-Beta` · `3D Physics`
-- **PT:** Xadrez 3D tático-cinematográfico com motor de regras FIDE puro em **C#** desacoplado da engine gráfica, IA Minimax com poda Alfa-Beta, máquina de estados determinística de combate e confirmação física de impacto via `ShapeCast3D`/`RayCast3D`.
-- **EN:** Cinematic 3D chess game built on a decoupled pure **C#** FIDE rules engine, Alpha-Beta Minimax AI, deterministic combat state machine, and `ShapeCast3D`/`RayCast3D` weapon collision detection in Godot 4 .NET.
+#### 📱 Suíte Aurora Mobile & ♟️ Magic Chess `🔒 Mobile & Game Eng.`
+`Flutter` · `Kotlin Native Channels` · `Firebase` · `C#` · `Godot 4 .NET`
+- **PT:** **Suíte Aurora (`Atenção, Hábitos, Crescimento, Hidratação`):** 4 apps Flutter com coleta nativa Android (`UsageStatsManager`), alarmes resilientes a reboot e Firestore. **Magic Chess:** xadrez 3D com motor FIDE puro em **C#** desacoplado, IA Minimax Alfa-Beta e colisão física `ShapeCast3D`/`RayCast3D`.
+- **EN:** **Aurora Mobile Suite:** 4 standalone Flutter apps with native Android session tracking (`UsageStatsManager`) and Firestore sync. **Magic Chess:** 3D tactical chess built on a decoupled pure **C#** FIDE engine, Alpha-Beta Minimax AI, and `ShapeCast3D` weapon impact detection.
 
 </td>
 </tr>
@@ -243,14 +280,11 @@
 
 ### 📂 Repositórios Públicos em Destaque | Open Public Repositories
 
-| Repositório / Repository | Stack | Descrição (PT-BR / EN) |
+| Repositório / Repository | Stack | Destaques de Engenharia (PT-BR / EN) |
 | :--- | :--- | :--- |
-| [**`LinkedIn_Reply_Generator`**](https://github.com/isaias99i/LinkedIn_Reply_Generator) | `C#` · `.NET` · `OpenAI` | **PT:** Gerador automatizado de respostas profissionais contextualizadas integrando C# e IA generativa.<br>**EN:** Automated context-aware professional reply generator built with C# and OpenAI APIs. |
-| [**`ponto-de-alavanca`**](https://github.com/isaias99i/ponto-de-alavanca) | `HTML5` · `CSS3` · `Pages` | **PT:** Portal institucional, termos de uso, privacidade DPAPI e governança OAuth do canal Ponto de Alavanca.<br>**EN:** Official portal, terms of service, DPAPI privacy docs, and OAuth governance for Ponto de Alavanca. |
-| [**`urbanmobility`**](https://github.com/isaias99i/urbanmobility) | `Flutter` · `Dart` | **PT:** Aplicativo multiplataforma voltado a fluxos e experiência de mobilidade urbana.<br>**EN:** Cross-platform mobile application exploring urban mobility workflows in Flutter. |
-| [**`financeiro_app`**](https://github.com/isaias99i/financeiro_app) | `Flutter` · `Dart` | **PT:** Aplicação mobile pública de organização financeira pessoal (precursora da arquitetura Aurora Financeiro).<br>**EN:** Open mobile personal finance tracker and architectural predecessor to Aurora Financeiro. |
-| [**`aurora-tech-advisors-ts`**](https://github.com/isaias99i/aurora-tech-advisors-ts) | `TypeScript` · `DaisyUI` | **PT:** Laboratório público de componentes tipados e padrões de interface com TypeScript, Tailwind e DaisyUI.<br>**EN:** Public component and UI design sandbox built with TypeScript, Tailwind CSS, and DaisyUI. |
-| [**`Simulador_de_Banco_C`**](https://github.com/isaias99i/Simulador_de_Banco_C) | `C` | **PT:** Simulador de operações e estruturas de dados bancárias desenvolvido durante a graduação em Engenharia.<br>**EN:** Foundational Computer Engineering banking operations and data-structures simulator written in C. |
+| [**`Simulador_de_Banco_C`**](https://github.com/isaias99i/Simulador_de_Banco_C) | `C` · `CLI` · `Estruturas em Memória` | **PT:** **Desenvolvido 100% à mão em linguagem C pura** para a graduação em Engenharia da Computação (UNIFACS) e funcional **ponta a ponta**: criação dinâmica de novas contas, login e alternância de sessão entre múltiplos correntistas, gestão íntegra de saldos, depósitos, saques com validação de fundos e transferências atômicas entre contas.<br>**EN:** **Hand-crafted 100% from scratch in pure C** for Computer Engineering at UNIFACS and working **end-to-end**: dynamic account registration, multi-account login & session switching, strict in-memory balance management, deposits, validated withdrawals, and inter-account transfers. |
+| [**`LinkedIn_Reply_Generator`**](https://github.com/isaias99i/LinkedIn_Reply_Generator) | `C#` · `.NET` · `OpenAI API` | **PT:** Aplicação em C#/.NET que processa publicações e gera respostas profissionais contextualizadas integrando LLMs via API.<br>**EN:** Clean C#/.NET application that processes posts and generates context-aware professional replies powered by OpenAI APIs. |
+| [**`urbanmobility`**](https://github.com/isaias99i/urbanmobility) | `Flutter` · `Dart` · `Kotlin` · `TomTom SDK` | **PT:** Aplicativo mobile de mobilidade urbana em Flutter integrando mapas nativos Android (`PlatformView` em Kotlin para o TomTom Maps SDK).<br>**EN:** Cross-platform Flutter urban mobility app integrating native Android Kotlin `PlatformView` bindings for the TomTom Maps SDK. |
 
 ---
 
@@ -299,6 +333,6 @@
 | 📧 **E-mail / Hotmail** | [**`isaiascarlos99i@hotmail.com`**](mailto:isaiascarlos99i@hotmail.com) |
 | 💼 **LinkedIn** | [**`linkedin.com/in/isaías-rosa-928785173`**](https://www.linkedin.com/in/isa%C3%ADas-rosa-928785173/) |
 | 📄 **Currículo / Resume** | [**Português (PT-BR)**](./docs/CURRICULO_PT.md) · [**English (EN)**](./docs/RESUME_EN.md) |
-| 🌐 **Web / YouTube** | [**`isaias99i.github.io`**](https://isaias99i.github.io) · [**`@PontodeAlavanca`**](https://www.youtube.com/@PontodeAlavanca) |
+| 🐙 **GitHub** | [**`github.com/isaias99i`**](https://github.com/isaias99i) |
 
 </div>

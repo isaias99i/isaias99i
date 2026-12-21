@@ -1,6 +1,6 @@
 # Isaías Carlos Silva Rosa
 
-**Engenheiro de Software Full Stack (.NET 8 · C# · React · TypeScript · SQL Server · Docker)**  
+**Engenheiro de Software Full Stack (.NET 8 · C# · React · TypeScript · SQL Server · Flutter · Docker)**  
 📍 Salvador, Bahia, Brasil  
 📧 [isaiascarlos99i@hotmail.com](mailto:isaiascarlos99i@hotmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/isa%C3%ADas-rosa-928785173/) · 🐙 [github.com/isaias99i](https://github.com/isaias99i)
 
@@ -10,7 +10,7 @@
 
 ## Resumo Profissional
 
-Bacharel em **Engenharia da Computação (UNIFACS)** e Engenheiro de Software Full Stack com **mais de 4 anos de experiência** em back-end utilizando **C# e .NET** e **2+ anos** em front-end com **React, TypeScript, Tailwind CSS e DaisyUI**, além de atuação autoral em aplicações multiplataforma com **Flutter**.
+Bacharel em **Engenharia da Computação (UNIFACS)** e Engenheiro de Software Full Stack com **<!-- EXP_PT -->4 anos e 10 meses<!-- /EXP_PT --> de experiência como desenvolvedor** (desde `02/2022`), atuando fortemente em back-end com **C# e .NET**, em front-end moderno com **React, TypeScript, Tailwind CSS e DaisyUI** e em arquitetura multiplataforma com **Flutter**.
 
 Especializado no desenvolvimento de **APIs REST escaláveis**, **integração de sistemas corporativos e logísticos**, **otimização de performance em banco de dados** e **Clean Architecture**. Contribuições técnicas consistentemente pautadas por código limpo, segurança de software, automação e entrega contínua de valor ao negócio.
 
@@ -20,8 +20,8 @@ Especializado no desenvolvimento de **APIs REST escaláveis**, **integração de
 
 - **Back-End & Arquitetura:** `.NET 8`, `C#`, `.NET Core 3.1`, `.NET Framework (4.5–4.8)`, `ASP.NET Web API`, `REST APIs`, `Clean Architecture`, `Microsserviços`, `Multithreading`, `Design Patterns`
 - **Front-End & Mobile:** `React`, `TypeScript`, `Tailwind CSS`, `DaisyUI`, `Flutter`, `Dart`, `Design Systems`
-- **Banco de Dados & Persistência:** `SQL Server` (modelagem e tuning de performance), `PostgreSQL / Supabase (RLS, PL/pgSQL)`, `SQLite / Drift (Offline-First)`
-- **DevOps, Cloud & Automação:** `Docker`, `Kubernetes`, `.NET no Azure`, `Git`, `Power Automate`, `Power Apps`, `Cypress`
+- **Banco de Dados & Persistência:** `SQL Server` (modelagem e tuning de performance), `PostgreSQL / Supabase (FORCE RLS, PL/pgSQL)`, `SQLite / Drift (Offline-First & WebAssembly)`
+- **DevOps, Cloud & Automação:** `Docker`, `Kubernetes`, `.NET no Azure`, `Git`, `GitHub Actions`, `Power Automate`, `Power Apps`, `Cypress`
 - **Integrações Corporativas & Logísticas:** `EDIFACT (EDI)`, `ZPL (Zebra Programming Language)`, integração com serviços `TOTVS`, processamento assíncrono de arquivos B2B
 
 ---
@@ -53,7 +53,7 @@ Especializado no desenvolvimento de **APIs REST escaláveis**, **integração de
 - **Stack:** `.NET 8`, `.NET Framework`, `C#`, `SQL Server`, `REST APIs`, `Power Automate`, `Power Apps`, `Clean Architecture`, `Docker`, `Git`.
 
 ### **Junior Software Engineer** — Intralog *(TPC Logística Inteligente)*
-*Janeiro de 2022 – Junho de 2024 · Salvador, Bahia, Brasil*
+*Fevereiro de 2022 – Junho de 2024 · Salvador, Bahia, Brasil*
 
 - Desenvolvimento e manutenção de ferramentas internas, APIs REST, componentes web e sistemas de automação logística utilizando `.NET Core` e tecnologias legadas.
 - Otimização de processamento back-end concorrente e fortalecimento proativo da segurança e estabilidade dos sistemas internos.
@@ -64,10 +64,11 @@ Especializado no desenvolvimento de **APIs REST escaláveis**, **integração de
 
 ## Projetos Autorais & Arquitetura de Produto
 
-- **Aurora Financeiro (`Flutter · Supabase PostgreSQL · RLS · Drift Offline-First`):** Plataforma financeira multi-tenant (Android + Web) com motor aritmético exato em centavos inteiros/`Decimal` (zero `double`), sincronização Outbox idempotente, integração automática com 11 índices econômicos do Banco Central (BCB SGS), motor de financiamento SAC/Price e grade virtualizada para 10.000+ lançamentos.
-- **Aurora Design System (`React/TypeScript` & `Flutter`):** Arquitetura de design system duplo sem dependências externas de runtime, mantendo paridade visual 1:1 de tokens, 3 temas escuros, acessibilidade (`prefers-reduced-motion`) e internacionalização nativa em 4 idiomas (`pt`, `en`, `es`, `fr`).
-- **AgentOps Hub & Edit-Link (`Python · FastAPI · TypeScript · Cloudflare Workers · MCP`):** Orquestrador local multi-workspace para agentes de IA com governança de recursos e ponte MCP OAuth 2.0 integrando o Adobe Premiere Pro a LLMs via sidecar nativo.
-- **AI YouTube Factory / [Ponto de Alavanca](https://isaias99i.github.io) (`Python · FastAPI · React 19 · DPAPI`):** Pipeline desktop de automação audiovisual 16:9 e 9:16 com proteção criptográfica local DPAPI para tokens OAuth.
+- **Aurora Financeiro (`Flutter · Supabase PostgreSQL · FORCE RLS · Drift Offline-First`):** Plataforma financeira pessoal e imobiliária multi-tenant (Android + Web via `sqlite3.wasm`) com motor aritmético exato `Money(int cents)` + `Decimal` (zero `double`), FKs compostas anti-*cross-tenant*, 6 RPCs `PL/pgSQL` ACID idempotentes, sincronização diária de 11 séries econômicas do Banco Central (BCB SGS), motor de financiamento até 420x (SAC/Price, juros de obra e tranches TR/INCC), importador inteligente de CSV, OFX e faturas/contratos em PDF protegido por senha (deduplicação SHA-256) e grade virtualizada homologada em benchmarks com 10.000+ lançamentos.
+- **Aurora Design System (`React/TypeScript` & `Flutter`):** Arquitetura de design system duplo sem dependências externas de runtime, mantendo paridade visual 1:1 de tokens, 3 temas escuros (`Neural Core`, `Noir Neon`, `Aurora Boreal`), acessibilidade (`prefers-reduced-motion`) e internacionalização nativa em 4 idiomas (`pt`, `en`, `es`, `fr`).
+- **AgentOps Hub (`Python · FastAPI · React · TypeScript`):** Orquestrador web local multi-workspace para múltiplos agentes e CLIs de IA com governador autônomo de CPU/RAM, roteamento de modelos por especialidade e observabilidade em tempo real via SSE.
+- **AI YouTube Factory (`Python · FastAPI · React 19 · FFmpeg · DPAPI`):** Fábrica audiovisual desktop multi-canal e multi-nicho para criação automatizada e publicação assistida de vídeos 16:9 e 9:16, com proteção criptográfica local Windows DPAPI para credenciais OAuth.
+- **Simulador Bancário em C ([`Simulador_de_Banco_C`](https://github.com/isaias99i/Simulador_de_Banco_C)):** Sistema bancário completo desenvolvido 100% à mão em linguagem C pura durante a graduação em Engenharia da Computação, operando ponta a ponta com criação dinâmica de contas, autenticação multiusuário, consulta e integridade de saldos, saques validados, depósitos e transferências entre contas em memória.
 
 ---
 
